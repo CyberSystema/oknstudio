@@ -28,7 +28,7 @@ jobs:
 
     steps:
       - name: ☦️ Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           # Pin to the default branch. This job runs under a privileged
           # workflow_run context (contents: write); checking out an arbitrary
